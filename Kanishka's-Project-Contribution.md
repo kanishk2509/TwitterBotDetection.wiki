@@ -1,7 +1,3 @@
-Kanishka's contribution
-
-***
-
 1. ApproachV1 - Bag of words approach, Sample implementation of Classifiers on some data. Not based on any of the papers. Its just their to test the classifiers hands on before implementing the real training set.
 
 2. ApproachV2 - Bag of words approach, loosely based on ApproachV1. Input a user id and the program will mine real time twitter data, send it to classifier and the classifier will tell if its a bot oot.
@@ -28,5 +24,3 @@ Kanishka's contribution
    * Similarity in URLs posted by users as bot tend to promote similar URLs to generate traffic  (Cosine similarity)
    * Total number of tweets
 
-
-***
