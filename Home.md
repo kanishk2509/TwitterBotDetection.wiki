@@ -4,7 +4,7 @@ The project is implemented as one of the ECTS requirements for University of Pas
 
 The project evaluates certain approaches as mentioned in the project report. Each "ApproachV(n)" directory is a stand alone implementation of respective approaches.
 
-The word "training dataset" thereby refers to real-time mined data from Twitter. The base Kaggle dataset[2] used was only annotated for "user-id" and "bots/humans".
+The word "training dataset" and "test dataset" thereby refers to real-time mined data from Twitter. The base dataset used was only annotated for "user-id" and "bots/humans".
 
 Classifiers used in the project :
 1. Decision Tree
@@ -40,21 +40,6 @@ Extraction of following features to generate the training dataset.
    * User mentions ratio
    * URL ratio
 
-Implementation :
-- Train classifiers (DT, RF, MNB) with the above training dataset.
-- To test, input a twitter user id along with a classifier of choice.
-- Program will mine real time twitter data for this test id.
-- Post mining, the program sends the data to chosen classifiers. 
-- The classifier generates an output (0 or 1) predicting whether the test id is a bot(1) or human(0).
-- Navigate to 'ApproachV3/src' folder. 
-- Type the following command on the terminal:
-
-  python3 BotClassifier.py 'test user id' 'rf|dt|nb'
-
-Example : 
-
-  python3 BotClassifier.py 16712547 rf
-
 ApproachV4
 ----------
 Extraction of following features to generate the training dataset.
@@ -68,6 +53,5 @@ Extraction of following features to generate the training dataset.
 8. Length of user description
 9. Sentiment of user description
 10. Total number of tweets
-
-Implementation is same as ApproachV3.
+11. User description
 
